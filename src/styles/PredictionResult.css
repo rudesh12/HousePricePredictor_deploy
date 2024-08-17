@@ -1,0 +1,13 @@
+.prediction-result {
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    background-color: #e9ecef;
+  }
+  
+  .prediction-result h2 {
+    margin: 0;
+  }
+  

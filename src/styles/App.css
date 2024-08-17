@@ -1,0 +1,19 @@
+.app-container {
+  background-image: url(estate.png);
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.app-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.prediction-result {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  color: green;
+}

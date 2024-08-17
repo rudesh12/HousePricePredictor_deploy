@@ -1,0 +1,18 @@
+.header {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(to right, transparent, rgb(187, 244, 255), transparent);
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.header p {
+  margin: 5px 0;
+}
+
+.header a {
+  color: #007bff;
+  text-decoration: none;
+}
