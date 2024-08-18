@@ -14,6 +14,7 @@ const App = () => {
     try {
       const response = await fetch('https://api.render.com/deploy/srv-cr0q2v3qf0us73fdvjs0?key=on6ZN8vMAQo', {
         method: 'POST',
+        mode: 'no-cors'
         headers: {
           'Content-Type': 'application/json',
         },
