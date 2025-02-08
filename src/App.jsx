@@ -12,7 +12,7 @@ const App = () => {
 
   const handleFormSubmit = async (formData) => {
     try {
-      const response = await fetch('https://api.render.com/deploy/srv-cr0q2v3qf0us73fdvjs0?key=gujyjlLdU-U', {
+      const response = await fetch('https://backend-fastapi-lgbm.onrender.com/predict', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
